@@ -19,3 +19,13 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Keep shared blog URLs stable when writeups move.
+[[redirects]]
+  from = "/blog/exploring-math-difficulty-with-black-box-methods"
+  to = "https://github.com/craterink/math-rl/blob/main/tinker_workflows/evaluation/experiments/task_difficulty/README.md"
+  status = 302
+[[redirects]]
+  from = "/blog/how-does-temperature-affect-math-reasoning"
+  to = "https://github.com/craterink/math-rl/blob/main/tinker_workflows/evaluation/experiments/decoding/README.md"
+  status = 302
